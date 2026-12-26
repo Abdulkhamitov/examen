@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Генератор паролей</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="password-app">
+    <h2>Генератор паролей</h2>
+
+    <div class="password-output">
+        <input type="text" id="password" readonly placeholder="Нажмите «Сгенерировать»">
+        <button id="copy">Копировать</button>
+    </div>
+
+    <div class="error-msg" id="errorMsg">Выберите хотя бы один тип символов!</div>
+
+    <div class="control-group">
+        <div class="slider-header">
+            <label for="length">Длина пароля:</label>
+            <span id="lengthValue">12</span>
+        </div>
+        <input type="range" id="length" min="4" max="32" value="12">
+    </div>
+
+    <div class="checkboxes">
+        <label class="checkbox-item">
+            <input type="checkbox" id="chkLower" checked>
+            Строчные (a-z)
+        </label>
+        <label class="checkbox-item">
+            <input type="checkbox" id="chkUpper" checked>
+            Заглавные (A-Z)
+        </label>
+        <label class="checkbox-item">
+            <input type="checkbox" id="chkDigits" checked>
+            Цифры (0-9)
+        </label>
+        <label class="checkbox-item">
+            <input type="checkbox" id="chkSpecial">
+            Спецсимволы (!@#$)
+        </label>
+    </div>
+
+    <div class="strength-container">
+        <div class="strength-label">
+            <span>Надёжность пароля:</span>
+            <span id="strengthText">—</span>
+        </div>
+        <div class="strength-bar">
+            <div class="strength-fill" id="strengthFill"></div>
+        </div>
+    </div>
+
+    <button id="generate">Сгенерировать</button>
+
+    <div class="author-info">
+        <strong>Автор работы:</strong> [Ваша Фамилия И.О.]<br>
+        Группа: № 418 | Специальность: 09.02.07
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
